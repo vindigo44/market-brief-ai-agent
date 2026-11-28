@@ -1,6 +1,6 @@
 # Market Brief AI Agent
 
-**Date et heure de génération :** 2026-11-28 05:03 (UTC)
+**Date et heure de génération :** 2026-11-28 19:10 (UTC)
 
 > ⚠️ Analyse **éducative** générée automatiquement. Elle ne constitue **pas** un conseil financier.
 
@@ -10,10 +10,10 @@ _Résumé généré localement (mode fallback, sans IA). Analyse éducative, ne 
 
 **Marché US.** S&P 500 (+1.60% sur 1j, tendance baissière); Nasdaq (+2.31% sur 1j, tendance baissière); Dow Jones (+1.18% sur 1j, tendance baissière); Apple (+0.83% sur 1j, tendance haussière); Microsoft (+0.60% sur 1j, tendance baissière); Nvidia (+0.80% sur 1j, tendance baissière); Tesla (+5.22% sur 1j, tendance haussière); Amazon (+3.96% sur 1j, tendance baissière); Meta (+3.13% sur 1j, tendance haussière); Alphabet (Google) (+0.68% sur 1j, tendance baissière).
 
-**Marché France / Europe.** CAC 40 (+0.58% sur 1j, tendance baissière); Euro Stoxx 50 (+1.24% sur 1j, tendance baissière); DAX (+0.90% sur 1j, tendance baissière); LVMH (+2.57% sur 1j, tendance haussière); L'Oréal (+0.71% sur 1j, tendance haussière); Airbus (+2.02% sur 1j, tendance baissière); TotalEnergies (+1.40% sur 1j, tendance baissière); BNP Paribas (+2.74% sur 1j, tendance baissière); Schneider Electric (+1.11% sur 1j, tendance baissière); Hermès (+1.64% sur 1j, tendance baissière).
+**Marché France / Europe.** CAC 40 (+0.58% sur 1j, tendance baissière); Euro Stoxx 50 (+1.24% sur 1j, tendance baissière); DAX (+0.90% sur 1j, tendance baissière); LVMH (-0.02% sur 1j, tendance haussière); L'Oréal (-0.30% sur 1j, tendance haussière); Airbus (+0.97% sur 1j, tendance baissière); TotalEnergies (+0.26% sur 1j, tendance baissière); BNP Paribas (+1.41% sur 1j, tendance baissière); Schneider Electric (+0.52% sur 1j, tendance baissière); Hermès (+0.86% sur 1j, tendance baissière).
 
-**Signaux positifs à surveiller :** Tesla (+6.83% sur 5j), Meta (+5.49% sur 5j), Dow Jones (+3.42% sur 5j), Nvidia (+3.09% sur 5j).
-**Signaux négatifs à surveiller :** Schneider Electric (-6.89% sur 5j).
+**Signaux positifs à surveiller :** Tesla (+6.83% sur 5j), Meta (+5.49% sur 5j), LVMH (+4.97% sur 5j), Hermès (+4.73% sur 5j), Dow Jones (+3.42% sur 5j), Nvidia (+3.09% sur 5j), Airbus (+3.03% sur 5j).
+**Signaux négatifs à surveiller :** aucun signal marqué sur 5 jours.
 **Risques à suivre :** Nvidia (volatilité élevée), Tesla (volatilité élevée), Alphabet (Google) (volatilité élevée), Meta (volatilité élevée), Amazon (volatilité élevée), Nasdaq (volatilité élevée).
 
 **Conclusion éducative.** Ce panorama présente des signaux positifs, des signaux négatifs et des risques à suivre, uniquement à titre pédagogique. Il ne constitue pas un conseil financier.
@@ -50,13 +50,13 @@ _Résumé généré localement (mode fallback, sans IA). Analyse éducative, ne 
 ### Watchlist actions France
 | Actif | Dernier | 1j | 5j | 1 mois | Tendance | Volume |
 | --- | ---: | ---: | ---: | ---: | :---: | ---: |
-| LVMH (MC.PA) | 401.05 | +2.57% | +2.33% | +3.30% | 🟢 haussière | 380 161 |
-| L'Oréal (OR.PA) | 445.15 | +0.71% | +1.97% | +3.50% | 🟢 haussière | 217 681 |
-| Airbus (AIR.PA) | 193.84 | +2.02% | -2.17% | +0.57% | 🔴 baissière | 735 658 |
-| TotalEnergies (TTE.PA) | 78.36 | +1.40% | -1.01% | -5.59% | 🔴 baissière | 1 837 023 |
-| BNP Paribas (BNP.PA) | 90.64 | +2.74% | -1.53% | +4.23% | 🔴 baissière | 1 691 219 |
-| Schneider Electric (SU.PA) | 219.05 | +1.11% | -6.89% | -9.74% | 🔴 baissière | 1 066 951 |
-| Hermès (RMS.PA) | 1 272.50 | +1.64% | +0.04% | +0.32% | 🔴 baissière | 55 115 |
+| LVMH (MC.PA) | 400.95 | -0.02% | +4.97% | +3.27% | 🟢 haussière | 380 223 |
+| L'Oréal (OR.PA) | 443.80 | -0.30% | +2.02% | +3.19% | 🟢 haussière | 217 681 |
+| Airbus (AIR.PA) | 195.72 | +0.97% | +3.03% | +1.55% | 🔴 baissière | 735 658 |
+| TotalEnergies (TTE.PA) | 78.56 | +0.26% | +0.47% | -5.35% | 🔴 baissière | 1 837 033 |
+| BNP Paribas (BNP.PA) | 91.92 | +1.41% | +2.65% | +5.70% | 🔴 baissière | 1 691 219 |
+| Schneider Electric (SU.PA) | 220.20 | +0.52% | -2.80% | -9.27% | 🔴 baissière | 1 066 951 |
+| Hermès (RMS.PA) | 1 283.50 | +0.86% | +4.73% | +1.18% | 🔴 baissière | 55 124 |
 
 ## Actions à surveiller
 
@@ -67,24 +67,27 @@ _Résumé généré localement (mode fallback, sans IA). Analyse éducative, ne 
 - **Amazon** (AMZN) — 254.12 | 5j -1.26% | tendance 🔴 baissière
 - **Meta** (META) — 628.96 | 5j +5.49% | tendance 🟢 haussière
 - **Alphabet (Google)** (GOOGL) — 274.96 | 5j +0.84% | tendance 🔴 baissière
-- **LVMH** (MC.PA) — 401.05 | 5j +2.33% | tendance 🟢 haussière
-- **L'Oréal** (OR.PA) — 445.15 | 5j +1.97% | tendance 🟢 haussière
-- **Airbus** (AIR.PA) — 193.84 | 5j -2.17% | tendance 🔴 baissière
-- **TotalEnergies** (TTE.PA) — 78.36 | 5j -1.01% | tendance 🔴 baissière
-- **BNP Paribas** (BNP.PA) — 90.64 | 5j -1.53% | tendance 🔴 baissière
-- **Schneider Electric** (SU.PA) — 219.05 | 5j -6.89% | tendance 🔴 baissière
-- **Hermès** (RMS.PA) — 1 272.50 | 5j +0.04% | tendance 🔴 baissière
+- **LVMH** (MC.PA) — 400.95 | 5j +4.97% | tendance 🟢 haussière
+- **L'Oréal** (OR.PA) — 443.80 | 5j +2.02% | tendance 🟢 haussière
+- **Airbus** (AIR.PA) — 195.72 | 5j +3.03% | tendance 🔴 baissière
+- **TotalEnergies** (TTE.PA) — 78.56 | 5j +0.47% | tendance 🔴 baissière
+- **BNP Paribas** (BNP.PA) — 91.92 | 5j +2.65% | tendance 🔴 baissière
+- **Schneider Electric** (SU.PA) — 220.20 | 5j -2.80% | tendance 🔴 baissière
+- **Hermès** (RMS.PA) — 1 283.50 | 5j +4.73% | tendance 🔴 baissière
 
 ## Signaux positifs
 
 - **Tesla** (TSLA) : +6.83% sur 5 jours
 - **Meta** (META) : +5.49% sur 5 jours
+- **LVMH** (MC.PA) : +4.97% sur 5 jours
+- **Hermès** (RMS.PA) : +4.73% sur 5 jours
 - **Dow Jones** (^DJI) : +3.42% sur 5 jours
 - **Nvidia** (NVDA) : +3.09% sur 5 jours
+- **Airbus** (AIR.PA) : +3.03% sur 5 jours
 
 ## Signaux négatifs
 
-- **Schneider Electric** (SU.PA) : -6.89% sur 5 jours
+_Aucun signal marqué sur 5 jours._
 
 ## Risques à suivre
 
@@ -97,18 +100,18 @@ _Résumé généré localement (mode fallback, sans IA). Analyse éducative, ne 
 
 ## News principales
 
+- [My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?](https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories) — *MarketWatch*
+- [A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?](https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories) — *MarketWatch*
+- [We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance](https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories) — *MarketWatch*
+- [I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?](https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories) — *MarketWatch*
 - [I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?](https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories) — *MarketWatch*
-- [I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?](https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories) — *MarketWatch*
-- [Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?](https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories) — *MarketWatch*
-- [These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia](https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories) — *MarketWatch*
-- [Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest](https://www.marketwatch.com/story/coming-next-year-medicare-advantage-plans-without-drug-coverage-for-almost-640-000-people-and-fewer-choices-for-the-rest-25242d69?mod=mw_rss_topstories) — *MarketWatch*
+- [Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now](https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html) — *CNBC Markets*
 - [Josh Brown lost a bet on Disney. It is now on his Best Stocks in the Market list](https://www.cnbc.com/2026/11/27/josh-brown-lost-a-bet-on-disney-it-is-now-on-his-best-stocks-in-the-market-list.html) — *CNBC Markets*
 - [Walmart is crushing SpaceX. Only one is a bargain](https://www.cnbc.com/2026/11/27/walmart-costco-valuations-ai-stocks.html) — *CNBC Markets*
 - [Semiconductor chips are the new oil. Here's why](https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html) — *CNBC Markets*
 - [Nvidia's billion-dollar board bet: Who's protected as lawsuits mount?](https://www.cnbc.com/2026/11/25/nvidias-billion-dollar-board-bet-whos-protected-as-lawsuits-mount.html) — *CNBC Markets*
-- [Anthropic teeters at $1 trillion market cap. Why it may stabilize from here](https://www.cnbc.com/2026/11/25/anthropic-stock-ipo-analyst-outlook.html) — *CNBC Markets*
-- [Are recent outages bad for software?](https://www.investing.com/news/stock-market-news/are-recent-outages-bad-for-software-5054117) — *Investing.com*
-- [Glass Lewis backs Vail Resorts board in proxy fight with activist Oasis](https://www.investing.com/news/stock-market-news/glass-lewis-backs-vail-resorts-board-in-proxy-fight-with-activist-oasis-5053937) — *Investing.com*
+- [Saab wins €450M radar order from Ukraine](https://www.investing.com/news/stock-market-news/saab-wins-450m-radar-order-from-ukraine-93CH-5054376) — *Investing.com*
+- [Indonesia weighs first subsidised fuel price hike in five years](https://www.investing.com/news/stock-market-news/indonesia-weighs-first-subsidised-fuel-price-hike-in-five-years-93CH-5054371) — *Investing.com*
 
 ## Disclaimer
 
