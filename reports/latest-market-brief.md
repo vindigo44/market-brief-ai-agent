@@ -1,6 +1,6 @@
 # Market Brief AI Agent
 
-**Date et heure de génération :** 2026-11-28 19:10 (UTC)
+**Date et heure de génération :** 2026-11-29 04:00 (UTC)
 
 > ⚠️ Analyse **éducative** générée automatiquement. Elle ne constitue **pas** un conseil financier.
 
@@ -100,18 +100,16 @@ _Aucun signal marqué sur 5 jours._
 
 ## News principales
 
-- [My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?](https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories) — *MarketWatch*
-- [A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?](https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories) — *MarketWatch*
-- [We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance](https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories) — *MarketWatch*
-- [I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?](https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories) — *MarketWatch*
-- [I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?](https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories) — *MarketWatch*
 - [Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now](https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html) — *CNBC Markets*
 - [Josh Brown lost a bet on Disney. It is now on his Best Stocks in the Market list](https://www.cnbc.com/2026/11/27/josh-brown-lost-a-bet-on-disney-it-is-now-on-his-best-stocks-in-the-market-list.html) — *CNBC Markets*
 - [Walmart is crushing SpaceX. Only one is a bargain](https://www.cnbc.com/2026/11/27/walmart-costco-valuations-ai-stocks.html) — *CNBC Markets*
 - [Semiconductor chips are the new oil. Here's why](https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html) — *CNBC Markets*
 - [Nvidia's billion-dollar board bet: Who's protected as lawsuits mount?](https://www.cnbc.com/2026/11/25/nvidias-billion-dollar-board-bet-whos-protected-as-lawsuits-mount.html) — *CNBC Markets*
-- [Saab wins €450M radar order from Ukraine](https://www.investing.com/news/stock-market-news/saab-wins-450m-radar-order-from-ukraine-93CH-5054376) — *Investing.com*
-- [Indonesia weighs first subsidised fuel price hike in five years](https://www.investing.com/news/stock-market-news/indonesia-weighs-first-subsidised-fuel-price-hike-in-five-years-93CH-5054371) — *Investing.com*
+- [Argentina’s bid to stop UK oil activity near Falklands rejected by international court](https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314) — *Investing.com*
+- [Iran used Starlink in attacks on US forces, Washington Post reports](https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432) — *Investing.com*
+- [Is selloff in copper prices a buying opportunity? Strategist answers](https://www.investing.com/news/stock-market-news/is-selloff-in-copper-prices-a-buying-opportunity-strategist-answers-5054445) — *Investing.com*
+- [Russia stocks lower at close of trade; MOEX Russia Index unchanged](https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5054407) — *Investing.com*
+- [Taiwan’s ruling party gains ground in local elections watched by China](https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403) — *Investing.com*
 
 ## Disclaimer
 
