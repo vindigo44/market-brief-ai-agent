@@ -1,6 +1,6 @@
 # Market Brief AI Agent
 
-**Date et heure de génération :** 2026-11-29 19:35 (UTC)
+**Date et heure de génération :** 2026-11-30 04:34 (UTC)
 
 > ⚠️ Analyse **éducative** générée automatiquement. Elle ne constitue **pas** un conseil financier.
 
@@ -100,18 +100,18 @@ _Aucun signal marqué sur 5 jours._
 
 ## News principales
 
+- [Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?](https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories) — *MarketWatch*
 - [I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?](https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories) — *MarketWatch*
 - [I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?](https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories) — *MarketWatch*
 - [I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?](https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories) — *MarketWatch*
 - [A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?](https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories) — *MarketWatch*
-- [My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?](https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories) — *MarketWatch*
 - [Stocks have struggled in November. History shows these names could do well in December](https://www.cnbc.com/2026/11/29/stocks-have-struggled-in-november-history-shows-these-names-could-do-well-in-december.html) — *CNBC Markets*
 - [The AI trade is faltering. Analysts like these stocks that don't depend on the technology](https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html) — *CNBC Markets*
 - [Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now](https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html) — *CNBC Markets*
 - [Josh Brown lost a bet on Disney. It is now on his Best Stocks in the Market list](https://www.cnbc.com/2026/11/27/josh-brown-lost-a-bet-on-disney-it-is-now-on-his-best-stocks-in-the-market-list.html) — *CNBC Markets*
 - [Walmart is crushing SpaceX. Only one is a bargain](https://www.cnbc.com/2026/11/27/walmart-costco-valuations-ai-stocks.html) — *CNBC Markets*
-- [SpaceX says Washington Post reporting Iran used Starlink to attacks US forces is ’patently false’](https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432) — *Investing.com*
-- [Which strategies performed best and worst in Q3 2026?](https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618) — *Investing.com*
+- [Asian stocks extend rebound as AI recovery, Korean fund plans lift sentiment](https://www.investing.com/news/stock-market-news/asian-stocks-extend-rebound-as-ai-recovery-korean-fund-plans-lift-sentiment-5054885) — *Investing.com*
+- [Why is Daiichi Life stock rallying today?](https://www.investing.com/news/stock-market-news/why-is-daiichi-life-stock-rallying-today-93CH-5054878) — *Investing.com*
 
 ## Disclaimer
 
