@@ -1,6 +1,6 @@
 # Market Brief AI Agent
 
-**Date et heure de génération :** 2026-12-15 08:58 (UTC)
+**Date et heure de génération :** 2026-12-16 05:16 (UTC)
 
 > ⚠️ Analyse **éducative** générée automatiquement. Elle ne constitue **pas** un conseil financier.
 
@@ -8,49 +8,53 @@
 
 Voici un bulletin de veille de marché préparé à des fins strictement éducatives. 
 
-*Avertissement : Cette analyse est purement éducative et ne constitue en aucun cas un conseil financier.*
+*Avertissement : Cette analyse est fournie à titre éducatif uniquement et ne constitue en aucun cas un conseil financier.*
 
 ---
 
-## Veille de Marché – 15 décembre 2026
+## Veille de Marché – Date : 16 décembre 2026
 
-### Marché US
+### 1. Marché US
 
 **Indices US :**
-Les principaux indices américains affichent une dynamique générale orientée à la baisse sur les horizons de 5 jours et d'un mois. 
-- S&P 500 : 6 984.58 (tendance baissière, -3.29% sur 5j)
-- Nasdaq : 23 308.75 (tendance baissière, -2.17% sur 5j)
-- Dow Jones : 48 499.55 (tendance baissière, -3.81% sur 5j)
+Les principaux indices américains affichent une dynamique générale orientée à la baisse sur les horizons de court terme (1 jour, 5 jours et 1 mois).
+- **S&P 500 (^GSPC)** : 6 984,58 (1j : -1,15% | 1 mois : -5,82% — tendance baissière)
+- **Nasdaq (^IXIC)** : 23 308,75 (1j : -1,18% | 1 mois : -4,90% — tendance baissière)
+- **Dow Jones (^DJI)** : 48 499,55 (1j : -1,01% | 1 mois : -6,02% — tendance baissière)
 
-**Watchlist US et Signaux :**
-- **Signaux positifs :** Aucun signal de forte hausse n'a été enregistré sur les 5 derniers jours.
-- **Signaux négatifs (variation 5j < -3%) :** Le secteur technologique subit des pressions notables, avec Alphabet (-7.35%), Microsoft (-6.62%), Nvidia (-5.54%) et Apple (-4.80%). Le Dow Jones enregistre également un signal négatif sur 5 jours (-3.81%).
-- **Risques à suivre :** Une volatilité élevée est observée sur plusieurs valeurs technologiques majeures, notamment Nvidia, Tesla, Meta et Alphabet.
+**Watchlist US & Signaux :**
+- **Signaux positifs (variation 5j > +3%)** : Aucun signal positif relevé sur cette période pour les valeurs suivies.
+- **Signaux négatifs (variation 5j < -3%)** : 
+  - Alphabet (GOOGL) : -7,35%
+  - Microsoft (MSFT) : -6,62%
+  - Nvidia (NVDA) : -5,54%
+  - Apple (AAPL) : -4,80%
+  - Dow Jones (^DJI) : -3,81%
+- **Risques à suivre** : Une volatilité élevée est observée sur plusieurs grandes valeurs technologiques, notamment Nvidia (NVDA), Tesla (TSLA), Meta (META) et Alphabet (GOOGL). L'actualité récente met également en lumière des doutes croissants autour du secteur lié à l'intelligence artificielle (IA), illustrés par des mouvements de correction importants sur certaines capitalisations majeures.
 
 ---
 
-### Marché France / Europe
+### 2. Marché France / Europe
 
 **Indices Europe :**
-Les marchés européens suivent la tendance corrective observée outre-Atlantique, avec des tendances affichées à la baisse sur un mois.
-- CAC 40 : 8 189.85 (tendance baissière, -1.45% sur 5j)
-- Euro Stoxx 50 : 6 056.97 (tendance baissière, -1.89% sur 5j)
-- DAX : 25 317.17 (tendance baissière, -1.72% sur 5j)
+Les marchés européens présentent une configuration plus contrastée selon les places boursières.
+- **CAC 40 (^FCHI)** : 8 216,08 (1j : -0,17% | 1 mois : -1,63% — tendance haussière)
+- **Euro Stoxx 50 (^STOXX50E)** : 6 075,15 (1j : -0,00% | 1 mois : -4,30% — tendance baissière)
+- **DAX (^GDAXI)** : 25 358,32 (1j : +0,17% | 1 mois : -4,66% — tendance baissière)
 
-**Watchlist France et Signaux :**
-- **Signaux positifs :** Aucun signal fort de hausse sur 5 jours, bien que des titres comme L'Oréal et Airbus affichent des tendances de fond haussières sur un mois.
-- **Signaux négatifs (variation 5j < -3%) :** TotalEnergies (-5.41%), LVMH (-4.78%) et Hermès (-3.62%) présentent des signaux négatifs marqués sur la période récente.
-- **Évolution sectorielle :** Les secteurs du luxe et de l'énergie font face à des reculs notables à court terme.
-
----
-
-### Actualités et Contexte Récent
-L'actualité financière met en avant la nécessité d'adopter des stratégies défensives face à la volatilité croissante et au recul saisonnier ("fourth-quarter slide") observé sur les places financières. Sur le plan technique, certains observateurs surveillent de près la proximité de configurations graphiques particulières sur le Nasdaq, tandis que le secteur technologique et l'intelligence artificielle continuent de susciter de nombreuses analyses sur les perspectives à moyen terme.
+**Watchlist France & Signaux :**
+- **Signaux positifs (variation 5j > +3%)** : Aucun signal positif marquant n'est enregistré sur les 5 derniers jours pour la sélection européenne.
+- **Signaux négatifs (variation 5j < -3%)** : 
+  - TotalEnergies (TTE.PA) : -6,23%
+  - LVMH (MC.PA) : -4,62%
+  - Hermès (RMS.PA) : -3,51%
+- **Risques à suivre** : TotalEnergies (TTE.PA) présente un volume inhabituel sur la période récente, combiné à un signal négatif notable sur 5 jours (-6,23%).
 
 ---
 
-### Conclusion éducative
-Cette période de marché illustre comment les indices globaux et les grandes valeurs technologiques peuvent traverser des phases de repli simultanées, souvent amplifiées par la volatilité. L'analyse technique des variations à court terme (comme les seuils de 5 jours ou d'un mois) permet d'observer la vitesse à laquelle le sentiment de marché peut évoluer d'une région à l'autre. 
+### 3. Conclusion éducative
+
+La séance met en évidence une correction généralisée sur les indices américains, particulièrement marquée par le repli des valeurs technologiques liées aux thématiques de l'intelligence artificielle. En Europe, la tendance demeure partagée entre la résistance relative de certains indices comme le CAC 40 et le repli d'autres places continentales, touchant notamment le secteur du luxe et de l'énergie. L'observation de la volatilité et des volumes d'échanges reste essentielle pour analyser la santé globale des marchés financiers.
 
 *Rappel : Cette analyse est éducative et ne constitue pas un conseil financier.*
 
@@ -59,40 +63,40 @@ Cette période de marché illustre comment les indices globaux et les grandes va
 ### Indices
 | Actif | Dernier | 1j | 5j | 1 mois | Tendance | Volume |
 | --- | ---: | ---: | ---: | ---: | :---: | ---: |
-| S&P 500 (^GSPC) | 6 984.58 | -1.15% | -3.29% | -5.82% | 🔴 baissière | 5 560 250 000 |
-| Nasdaq (^IXIC) | 23 308.75 | -1.18% | -2.17% | -4.90% | 🔴 baissière | 8 671 120 000 |
-| Dow Jones (^DJI) | 48 499.55 | -1.01% | -3.81% | -6.02% | 🔴 baissière | 573 240 000 |
+| S&P 500 (^GSPC) | 6 984.58 | -1.15% | -3.29% | -5.82% | 🔴 baissière | 3 542 142 000 |
+| Nasdaq (^IXIC) | 23 308.75 | -1.18% | -2.17% | -4.90% | 🔴 baissière | 8 690 359 000 |
+| Dow Jones (^DJI) | 48 499.55 | -1.01% | -3.81% | -6.02% | 🔴 baissière | 648 661 900 |
 
 ### Watchlist actions US
 | Actif | Dernier | 1j | 5j | 1 mois | Tendance | Volume |
 | --- | ---: | ---: | ---: | ---: | :---: | ---: |
-| Apple (AAPL) | 332.67 | -1.77% | -4.80% | -5.70% | 🔴 baissière | 46 720 200 |
-| Microsoft (MSFT) | 428.19 | -2.66% | -6.62% | -17.34% | 🔴 baissière | 27 078 700 |
-| Nvidia (NVDA) | 123.62 | -3.07% | -5.54% | -20.83% | 🔴 baissière | 211 739 500 |
-| Tesla (TSLA) | 362.57 | +3.84% | -1.51% | -4.52% | 🔴 baissière | 44 043 600 |
-| Amazon (AMZN) | 253.28 | +0.35% | -0.78% | -1.73% | 🔴 baissière | 38 298 400 |
-| Meta (META) | 659.14 | -4.10% | +1.31% | +5.23% | 🟢 haussière | 16 369 000 |
-| Alphabet (Google) (GOOGL) | 266.59 | -0.84% | -7.35% | -6.04% | 🔴 baissière | 33 448 600 |
+| Apple (AAPL) | 332.67 | -1.77% | -4.80% | -5.70% | 🔴 baissière | 39 657 586 |
+| Microsoft (MSFT) | 428.19 | -2.66% | -6.62% | -17.34% | 🔴 baissière | 30 524 685 |
+| Nvidia (NVDA) | 123.62 | -3.07% | -5.54% | -20.83% | 🔴 baissière | 296 020 776 |
+| Tesla (TSLA) | 362.57 | +3.84% | -1.51% | -4.52% | 🔴 baissière | 30 930 551 |
+| Amazon (AMZN) | 253.28 | +0.35% | -0.78% | -1.73% | 🔴 baissière | 37 150 929 |
+| Meta (META) | 659.14 | -4.10% | +1.31% | +5.23% | 🟢 haussière | 11 810 259 |
+| Alphabet (Google) (GOOGL) | 266.59 | -0.84% | -7.35% | -6.04% | 🔴 baissière | 29 540 183 |
 
 ## Marché France / Europe
 
 ### Indices
 | Actif | Dernier | 1j | 5j | 1 mois | Tendance | Volume |
 | --- | ---: | ---: | ---: | ---: | :---: | ---: |
-| CAC 40 (^FCHI) | 8 189.85 | -0.32% | -1.45% | -1.94% | 🔴 baissière | 0 |
-| Euro Stoxx 50 (^STOXX50E) | 6 056.97 | -0.30% | -1.89% | -4.59% | 🔴 baissière | 0 |
-| DAX (^GDAXI) | 25 317.17 | -0.16% | -1.72% | -4.82% | 🔴 baissière | 0 |
+| CAC 40 (^FCHI) | 8 216.08 | -0.17% | -1.57% | -1.63% | 🟢 haussière | 67 754 800 |
+| Euro Stoxx 50 (^STOXX50E) | 6 075.15 | -0.00% | -1.83% | -4.30% | 🔴 baissière | 19 071 900 |
+| DAX (^GDAXI) | 25 358.32 | +0.17% | -1.71% | -4.66% | 🔴 baissière | 0 |
 
 ### Watchlist actions France
 | Actif | Dernier | 1j | 5j | 1 mois | Tendance | Volume |
 | --- | ---: | ---: | ---: | ---: | :---: | ---: |
-| LVMH (MC.PA) | 376.15 | -1.16% | -4.78% | -6.89% | 🔴 baissière | 63 110 |
-| L'Oréal (OR.PA) | 461.60 | -0.45% | -0.70% | +2.54% | 🟢 haussière | 29 661 |
-| Airbus (AIR.PA) | 198.94 | -0.78% | +1.10% | -2.55% | 🟢 haussière | 78 979 |
-| TotalEnergies (TTE.PA) | 76.11 | +0.14% | -5.41% | -7.14% | 🔴 baissière | 220 100 |
-| BNP Paribas (BNP.PA) | 91.29 | -0.50% | -2.76% | -4.35% | 🔴 baissière | 111 542 |
-| Schneider Electric (SU.PA) | 224.50 | -1.21% | -1.04% | -7.06% | 🔴 baissière | 71 762 |
-| Hermès (RMS.PA) | 1 211.50 | -1.02% | -3.62% | -10.23% | 🔴 baissière | 5 344 |
+| LVMH (MC.PA) | 380.55 | -1.92% | -4.62% | -5.80% | 🔴 baissière | 764 041 |
+| L'Oréal (OR.PA) | 463.70 | +0.53% | -0.17% | +3.01% | 🟢 haussière | 435 509 |
+| Airbus (AIR.PA) | 200.50 | -1.04% | +1.03% | -1.79% | 🟢 haussière | 1 090 558 |
+| TotalEnergies (TTE.PA) | 76.00 | -0.17% | -6.23% | -7.27% | 🔴 baissière | 6 077 560 |
+| BNP Paribas (BNP.PA) | 91.75 | +0.27% | -2.64% | -3.87% | 🔴 baissière | 2 656 110 |
+| Schneider Electric (SU.PA) | 227.25 | +0.55% | -0.35% | -5.92% | 🔴 baissière | 1 301 795 |
+| Hermès (RMS.PA) | 1 224.00 | -0.49% | -3.51% | -9.30% | 🔴 baissière | 91 490 |
 
 ## Actions à surveiller
 
@@ -103,13 +107,13 @@ Cette période de marché illustre comment les indices globaux et les grandes va
 - **Amazon** (AMZN) — 253.28 | 5j -0.78% | tendance 🔴 baissière
 - **Meta** (META) — 659.14 | 5j +1.31% | tendance 🟢 haussière
 - **Alphabet (Google)** (GOOGL) — 266.59 | 5j -7.35% | tendance 🔴 baissière
-- **LVMH** (MC.PA) — 376.15 | 5j -4.78% | tendance 🔴 baissière
-- **L'Oréal** (OR.PA) — 461.60 | 5j -0.70% | tendance 🟢 haussière
-- **Airbus** (AIR.PA) — 198.94 | 5j +1.10% | tendance 🟢 haussière
-- **TotalEnergies** (TTE.PA) — 76.11 | 5j -5.41% | tendance 🔴 baissière
-- **BNP Paribas** (BNP.PA) — 91.29 | 5j -2.76% | tendance 🔴 baissière
-- **Schneider Electric** (SU.PA) — 224.50 | 5j -1.04% | tendance 🔴 baissière
-- **Hermès** (RMS.PA) — 1 211.50 | 5j -3.62% | tendance 🔴 baissière
+- **LVMH** (MC.PA) — 380.55 | 5j -4.62% | tendance 🔴 baissière
+- **L'Oréal** (OR.PA) — 463.70 | 5j -0.17% | tendance 🟢 haussière
+- **Airbus** (AIR.PA) — 200.50 | 5j +1.03% | tendance 🟢 haussière
+- **TotalEnergies** (TTE.PA) — 76.00 | 5j -6.23% | tendance 🔴 baissière
+- **BNP Paribas** (BNP.PA) — 91.75 | 5j -2.64% | tendance 🔴 baissière
+- **Schneider Electric** (SU.PA) — 227.25 | 5j -0.35% | tendance 🔴 baissière
+- **Hermès** (RMS.PA) — 1 224.00 | 5j -3.51% | tendance 🔴 baissière
 
 ## Signaux positifs
 
@@ -119,12 +123,12 @@ _Aucun signal marqué sur 5 jours._
 
 - **Alphabet (Google)** (GOOGL) : -7.35% sur 5 jours
 - **Microsoft** (MSFT) : -6.62% sur 5 jours
+- **TotalEnergies** (TTE.PA) : -6.23% sur 5 jours
 - **Nvidia** (NVDA) : -5.54% sur 5 jours
-- **TotalEnergies** (TTE.PA) : -5.41% sur 5 jours
 - **Apple** (AAPL) : -4.80% sur 5 jours
-- **LVMH** (MC.PA) : -4.78% sur 5 jours
+- **LVMH** (MC.PA) : -4.62% sur 5 jours
 - **Dow Jones** (^DJI) : -3.81% sur 5 jours
-- **Hermès** (RMS.PA) : -3.62% sur 5 jours
+- **Hermès** (RMS.PA) : -3.51% sur 5 jours
 - **S&P 500** (^GSPC) : -3.29% sur 5 jours
 
 ## Risques à suivre
@@ -133,21 +137,22 @@ _Aucun signal marqué sur 5 jours._
 - **Tesla** (TSLA) : volatilité élevée (volatilité 4.57%)
 - **Meta** (META) : volatilité élevée (volatilité 3.22%)
 - **Alphabet (Google)** (GOOGL) : volatilité élevée (volatilité 2.84%)
+- **TotalEnergies** (TTE.PA) : volume inhabituel (volatilité 1.50%)
 
 ## News principales
 
-- [A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against](https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories) — *MarketWatch*
 - [My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?](https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories) — *MarketWatch*
+- [‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?](https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories) — *MarketWatch*
+- [Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will](https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories) — *MarketWatch*
+- [Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’](https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories) — *MarketWatch*
 - [‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?](https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories) — *MarketWatch*
-- [Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part](https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories) — *MarketWatch*
-- [Why Oracle’s earnings beat could bring good news for the AI trade](https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories) — *MarketWatch*
-- [Use the market’s fourth-quarter slide to make these smart tax moves](https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html) — *CNBC Markets*
-- [Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern](https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html) — *CNBC Markets*
-- [Goldman on how to play defense in this tough market  — without paying up for it](https://www.cnbc.com/2026/12/14/goldman-on-playing-defense-in-a-tough-market-without-paying-up-for-it.html) — *CNBC Markets*
-- [Top tech analyst Mahaney gives his favorite picks for 2027](https://www.cnbc.com/2026/12/14/mark-mahaney-2027-internet-stock-picks.html) — *CNBC Markets*
-- [Two exchanges on Josh Brown’s list are mounting comebacks. Where they are going as volatility picks up](https://www.cnbc.com/2026/12/14/josh-brown-best-stocks-ice-cme-group.html) — *CNBC Markets*
-- [Stellantis agrees to compensate drivers over Takata airbags; shares slip](https://www.investing.com/news/stock-market-news/stellantis-agrees-to-compensate-drivers-over-takata-airbags-shares-slip-5086720) — *Investing.com*
-- [Memory chip prices set to slide from 2028 as supply outpaces demand](https://www.investing.com/news/stock-market-news/memory-chip-prices-set-to-slide-from-2028-as-supply-outpaces-demand-5086716) — *Investing.com*
+- [Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading](https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html) — *CNBC Markets*
+- [Wednesday's big stock stories: What’s likely to move the market in the next trading session](https://www.cnbc.com/2026/12/15/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html) — *CNBC Markets*
+- [As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it](https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html) — *CNBC Markets*
+- [Investors can pick up extra yield in a 'quintessential' tax-free bond](https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html) — *CNBC Markets*
+- [Doubts around Oracle reflect uncertainty across the entire AI trade](https://www.cnbc.com/2026/12/15/doubts-around-oracle-reflect-uncertainty-across-the-entire-ai-trade.html) — *CNBC Markets*
+- [Trump says U.S. willing to export more chips to China, Xinhua reports](https://www.investing.com/news/stock-market-news/trump-says-us-willing-to-export-more-chips-to-china-xinhua-reports-5088905) — *Investing.com*
+- [Japan Tobacco shares fall on report of Imperial Brands rejecting takeover bid](https://www.investing.com/news/stock-market-news/japan-tobacco-shares-fall-on-report-of-imperial-brands-rejecting-takeover-bid-5088891) — *Investing.com*
 
 ## Disclaimer
 
