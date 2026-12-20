@@ -1,54 +1,22 @@
 # Market Brief AI Agent
 
-**Date et heure de génération :** 2026-12-20 02:28 (UTC)
+**Date et heure de génération :** 2026-12-20 16:21 (UTC)
 
 > ⚠️ Analyse **éducative** générée automatiquement. Elle ne constitue **pas** un conseil financier.
 
 ## Résumé IA
 
-Voici une analyse de veille de marché préparée à des fins strictement éducatives. 
+_Résumé généré localement (mode fallback, sans IA). Analyse éducative, ne constitue pas un conseil financier._
 
-*Avertissement : Cette analyse est purement éducative et ne constitue en aucun cas un conseil financier.*
+**Marché US.** S&P 500 (+1.46% sur 1j, tendance haussière); Nasdaq (+1.92% sur 1j, tendance haussière); Dow Jones (+1.23% sur 1j, tendance baissière); Apple (+2.75% sur 1j, tendance baissière); Microsoft (+2.95% sur 1j, tendance baissière); Nvidia (+2.50% sur 1j, tendance haussière); Tesla (+4.60% sur 1j, tendance haussière); Amazon (+1.91% sur 1j, tendance haussière); Meta (+1.23% sur 1j, tendance haussière); Alphabet (Google) (+0.92% sur 1j, tendance haussière).
 
----
+**Marché France / Europe.** CAC 40 (+0.99% sur 1j, tendance baissière); Euro Stoxx 50 (+1.15% sur 1j, tendance haussière); DAX (+1.15% sur 1j, tendance haussière); LVMH (+1.41% sur 1j, tendance baissière); L'Oréal (+1.00% sur 1j, tendance baissière); Airbus (+1.35% sur 1j, tendance haussière); TotalEnergies (+1.67% sur 1j, tendance baissière); BNP Paribas (+1.51% sur 1j, tendance haussière); Schneider Electric (+0.50% sur 1j, tendance haussière); Hermès (+0.69% sur 1j, tendance baissière).
 
-### Date de génération : 2026-12-20 02:28 (UTC)
+**Signaux positifs à surveiller :** Tesla (+12.65% sur 5j), Nvidia (+10.73% sur 5j), Nasdaq (+5.51% sur 5j), Alphabet (Google) (+5.07% sur 5j), Amazon (+4.75% sur 5j), Meta (+3.65% sur 5j), S&P 500 (+3.33% sur 5j).
+**Signaux négatifs à surveiller :** LVMH (-5.14% sur 5j), Hermès (-4.72% sur 5j).
+**Risques à suivre :** Nvidia (volatilité élevée), Tesla (volatilité élevée), Tesla (volume inhabituel), Meta (volatilité élevée), Alphabet (Google) (volatilité élevée), Alphabet (Google) (volume inhabituel), Nasdaq (volatilité élevée), Microsoft (volume inhabituel), Schneider Electric (volume inhabituel), Amazon (volume inhabituel), Airbus (volume inhabituel), S&P 500 (volume inhabituel), LVMH (volume inhabituel), TotalEnergies (volume inhabituel), BNP Paribas (volume inhabituel), Apple (volume inhabituel), Hermès (volume inhabituel), Dow Jones (volume inhabituel), Euro Stoxx 50 (volume inhabituel), DAX (volume inhabituel), CAC 40 (volume inhabituel), L'Oréal (volume inhabituel).
 
----
-
-### Marché US
-
-Le marché américain affiche une dynamique globale positive, emmené par ses grands indices et les valeurs technologiques. 
-
-*   **Indices US :** Le S&P 500 (^GSPC) progresse à 7 301,33 (+1,46% sur 1 jour, +3,33% sur 5 jours) dans une tendance haussière. Le Nasdaq (^IXIC) surperforme avec une hausse de 1,92% sur 1 jour et de 5,51% sur 5 jours (tendance haussière). Le Dow Jones (^DJI), en revanche, affiche une dynamique plus contrastée à 49 574,63 (+1,23% sur 1 jour, mais -0,97% sur 1 mois) avec une tendance de fond qualifiée de baissière.
-*   **Signaux positifs :** De fortes hausses sur 5 jours sont observées sur les géants de la tech et les indices, notamment Tesla (TSLA) à +12,65%, Nvidia (NVDA) à +10,73%, Alphabet (GOOGL) à +5,07%, Amazon (AMZN) à +4,75%, et Meta (META) à +3,65%.
-*   **Risques à suivre :** Une volatilité élevée est signalée sur plusieurs valeurs de premier plan telles que Nvidia (NVDA), Tesla (TSLA), Meta (META) et Alphabet (GOOGL), ainsi que sur le Nasdaq. De plus, de nombreux volumes inhabituels sont relevés à travers l'ensemble de la cote américaine, invitant à la prudence et à surveiller l'évolution des carnets d'ordres.
-
----
-
-### Marché France / Europe
-
-En Europe, la situation est plus hétérogène, partagée entre des indices majoritairement bien orientés et un secteur du luxe sous pression.
-
-*   **Indices Europe :** Le CAC 40 (^FCHI) se situe à 8 154,31 points (+0,99% sur 1 jour, mais -0,92% sur 5 jours, tendance baissière). L'Euro Stoxx 50 (^STOXX50E) à 6 120,59 (+0,74% sur 5 jours) et le DAX (^GDAXI) à 25 464,88 (+0,59% sur 5 jours) affichent quant à eux une tendance haussière.
-*   **Signaux négatifs :** Le secteur du luxe européen traverse une séquence délicate. Sur une période de 5 jours, LVMH (MC.PA) recule de -5,14% et Hermès (RMS.PA) baisse de -4,72%, ce qui constitue des signaux négatifs notables.
-*   **Risques à suivre :** Des volumes inhabituels sont constatés sur de multiples titres européens de premier plan (LVMH, Hermès, TotalEnergies, BNP Paribas, Schneider Electric, Airbus, L'Oréal), de même que sur les principaux indices de la zone. Cette configuration technique appelle à surveiller de près les réactions du marché aux prochaines publications et actualités macroéconomiques.
-
----
-
-### Actualités et tendances sectorielles
-
-L'actualité internationale met en lumière plusieurs thématiques transversales :
-*   L'intelligence artificielle continue de capturer l'attention des observateurs, tant du point de vue de son adoption par les grandes entreprises et les indices que des préoccupations technologiques et de cybersécurité associées.
-*   Les performances de la tech américaine contrastent avec les questionnements autour de certains secteurs traditionnels ou du luxe en Europe, illustrant une rotation ou une sélectivité accrue dans le comportement des intervenants de marché.
-
----
-
-### Conclusion éducative
-
-Cette séance met en évidence une dichotomie entre un marché américain globalement soutenu par les valeurs technologiques à forte capitalisation et un marché européen plus partagé, marqué par la faiblesse temporaire du secteur du luxe. L'observation conjointe des variations de prix, de la volatilité et des volumes inhabituels permet d'analyser la santé et la nervosité d'un marché à un instant donné.
-
-*Rappel : Cette analyse est fournie à des fins éducatives et ne constitue en aucun cas un conseil financier.*
+**Conclusion éducative.** Ce panorama présente des signaux positifs, des signaux négatifs et des risques à suivre, uniquement à titre pédagogique. Il ne constitue pas un conseil financier.
 
 ## Marché US
 
@@ -149,18 +117,18 @@ Cette séance met en évidence une dichotomie entre un marché américain global
 
 ## News principales
 
-- [My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?](https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories) — *MarketWatch*
-- [‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?](https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories) — *MarketWatch*
-- [My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?](https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories) — *MarketWatch*
-- [‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories) — *MarketWatch*
+- [How Micron morphed into one of America’s biggest moneymakers — in three charts](https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories) — *MarketWatch*
+- [Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?](https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories) — *MarketWatch*
 - [I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?](https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories) — *MarketWatch*
+- [‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories) — *MarketWatch*
+- [Stocks just surged out of correction territory — why that’s actually bad news for the bulls](https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories) — *MarketWatch*
+- [Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027](https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html) — *CNBC Markets*
+- [Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027](https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html) — *CNBC Markets*
+- [New Berkshire buys push its Delta stake above 10%](https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html) — *CNBC Markets*
 - [The resilient S&P 500 is about to pull off a feat this year that it's never done before](https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html) — *CNBC Markets*
 - [Buy these stocks that have more room to run in 2027 and beyond, Bank of America says](https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html) — *CNBC Markets*
-- [Apple is showing early signs of a longer-term comeback. What the charts say](https://www.cnbc.com/2026/12/18/apple-is-showing-early-signs-of-a-longer-term-comeback-what-the-charts-say.html) — *CNBC Markets*
-- [Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100](https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html) — *CNBC Markets*
-- [Constellation Energy is more than an AI power play. Why I'm buying the stock](https://www.cnbc.com/2026/12/18/constellation-energy-is-more-than-an-ai-power-play-why-im-buying-the-stock.html) — *CNBC Markets*
-- [Wall Street bets on Chinese stock market recovery after bruising 2026 selloff](https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706) — *Investing.com*
-- [Japan moves to revive options market as single-stock trading nearly doubles](https://www.investing.com/news/stock-market-news/japan-moves-to-revive-options-market-as-singlestock-trading-nearly-doubles-5096680) — *Investing.com*
+- [US Senate rejects Trump’s FTC pick as departing Republicans join Democrats](https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893) — *Investing.com*
+- [Investing.com’s stocks to watch in the week ahead: December 21–25, 2026](https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170) — *Investing.com*
 
 ## Disclaimer
 
