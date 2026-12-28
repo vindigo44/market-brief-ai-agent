@@ -1,140 +1,113 @@
 # Market Brief AI Agent
 
-**Date et heure de génération :** 2026-12-28 03:28 (UTC)
+**Date et heure de génération :** 2026-12-28 21:43 (UTC)
 
 > ⚠️ Analyse **éducative** générée automatiquement. Elle ne constitue **pas** un conseil financier.
 
 ## Résumé IA
 
+Voici une analyse éducative de la veille de marché basée sur les données générées le 28 décembre 2026 à 21:43 (UTC).
+
+---
+
+### Analyse du Marché US
+
+Les indices américains affichent globalement une dynamique positive sur les 5 derniers jours, malgré de légères variations journalières négatives. 
+* **Indices :** Le S&P 500 (-0.16% sur 1j, +1.61% sur 5j), le Nasdaq (-0.38% sur 1j, +0.81% sur 5j) et le Dow Jones (-0.11% sur 1j, +1.83% sur 5j) confirment tous une **tendance haussière** de fond.
+* **Watchlist US :** La majorité des grandes valeurs technologiques affichent des performances hebdomadaires dans le vert, à l'image d'Amazon qui enregistre un **signal positif** avec une progression de +3.65% sur 5 jours. 
+* **Risques à suivre :** Une attention particulière doit être portée sur des valeurs comme Nvidia et Tesla, identifiées avec une **volatilité élevée**. 
+
+---
+
+### Analyse du Marché France / Europe
+
+Le marché européen se distingue par une dynamique de progression marquée sur la période récente.
+* **Indices :** Le CAC 40 progresse de +3.03% sur 5 jours (**signal positif**), tandis que l'Euro Stoxx 50 (+3.96%) et le DAX allemand (+5.08%) affichent de fortes hausses hebdomadaires, le DAX confirmant ainsi un net **signal positif**.
+* **Watchlist France :** Plusieurs grandes capitalisations affichent des performances notables sur 5 jours, constituant des **signaux positifs** notables, notamment Airbus (+4.97%), BNP Paribas (+4.52%), TotalEnergies (+4.04%) et Hermès (+3.11%). À l'inverse, des titres comme LVMH et L'Oréal affichent une tendance de fond qualifiée de baissière sur le mois écoulé, illustrant la diversité des dynamiques sectorielles.
+
+---
+
+### Synthèse des Signaux et Actualités
+
+* **Signaux positifs :** Fortes performances hebdomadaires (> +3%) pour le DAX, Airbus, BNP Paribas, TotalEnergies, l'Euro Stoxx 50, Amazon, Hermès et le CAC 40.
+* **Signaux négatifs :** Aucun signal majeur de baisse hebdomadaire n'a été relevé sur les indices et valeurs suivis (> -3%).
+* **Risques à suivre :** La volatilité élevée sur certaines valeurs technologiques et automobiles américaines (Nvidia, Tesla), ainsi que les incertitudes macroéconomiques et géopolitiques évoquées dans l'actualité internationale (politique monétaire américaine, perspectives du gaz naturel).
+
+---
+
+### Conclusion Éducative
+
+Cette veille de marché illustre comment différents indices et actifs réagissent à des horizons temporels variés (journalier, hebdomadaire, mensuel). L'analyse technique et le suivi des indicateurs de tendance permettent d'identifier des dynamiques de marché, qu'elles soient haussières, neutres ou marquées par une volatilité accrue. 
+
 *Avertissement : Cette analyse est purement éducative et ne constitue en aucun cas un conseil financier.*
-
----
-
-# Veille de Marché – 28 décembre 2026
-
-## Marché US
-Les indices américains affichent une dynamique globale favorable sur les 5 derniers jours. Le S&P 500 progresse de +3,26% (à 7 430,93 points), le Nasdaq gagne +3,14% (à 25 187,15 points) et le Dow Jones affiche +3,20% (à 50 539,15 points). Tous trois évoluent actuellement dans une tendance haussière.
-
-Du côté de la watchlist US, plusieurs **signaux positifs** se démarquent sur une période de 5 jours :
-- **Microsoft (MSFT)** : +6,25%
-- **Amazon (AMZN)** : +5,70%
-- **Apple (AAPL)** : +5,15%
-- **Meta (META)** : +4,70%
-- **Tesla (TSLA)** : +4,65%
-- **Alphabet (GOOGL)** : +4,64%
-
-Aucun signal négatif majeur (variation sur 5 jours inférieure à -3%) n'est à recenser pour les valeurs suivies aux États-Unis.
-
-En matière de **risques à suivre**, une attention particulière est portée sur la volatilité élevée observée sur certaines valeurs technologiques et de croissance telles que :
-- **Nvidia (NVDA)**
-- **Tesla (TSLA)**
-- **Alphabet (Google) (GOOGL)**
-
----
-
-## Marché France / Europe
-Les indices européens affichent également une orientation positive notable sur les 5 derniers jours, emmenés par le DAX allemand qui progresse de +5,97% (à 26 305,62 points). Le CAC 40 gagne quant à lui +3,81% (à 8 382,20 points) et l'Euro Stoxx 50 s'adjuge +3,40% (à 6 257,19 points). L'ensemble de ces indices maintient une tendance haussière.
-
-Plusieurs **signaux positifs** (variation sur 5 jours > +3%) ressortent de la sélection européenne :
-- **Airbus (AIR.PA)** : +6,80%
-- **DAX (^GDAXI)** : +5,97%
-- **BNP Paribas (BNP.PA)** : +5,05%
-- **TotalEnergies (TTE.PA)** : +4,75%
-- **CAC 40 (^FCHI)** : +3,81%
-- **Hermès (RMS.PA)** : +3,69%
-- **Euro Stoxx 50 (^STOXX50E)** : +3,40%
-
-Aucun signal négatif sur 5 jours n'est à signaler pour les indices et actions de la zone Europe.
-
----
-
-## Actualités et tendances globales
-Les actualités récentes mettent en lumière plusieurs thématiques suivies par les observateurs :
-- Le développement continu de l'intelligence artificielle (IA), avec notamment des discussions réglementaires (projet de loi en Chine) et des analyses sectorielles concernant les dynamiques concurrentielles.
-- Des réflexions macroéconomiques et patrimoniales liées à la gestion des revenus locatifs, à l'impact des taux d'intérêt sur les crédits et l'assurance automobile, ainsi qu'aux stratégies de préparation à la retraite.
-
----
-
-## Conclusion éducative
-Cette période de fin d'année met en évidence une dynamique haussière généralisée tant sur les places américaines qu'européennes, soutenue par des performances hebdomadaires solides de la part des indices de référence et de plusieurs grandes capitalisations. Toutefois, la présence de risques liés à la volatilité sur des secteurs dynamiques rappelle l'importance d'observer la dispersion des mouvements de prix avec objectivité. 
-
-*Rappel : Cette analyse est fournie à des fins éducatives uniquement et ne constitue pas un conseil financier.*
 
 ## Marché US
 
 ### Indices
 | Actif | Dernier | 1j | 5j | 1 mois | Tendance | Volume |
 | --- | ---: | ---: | ---: | ---: | :---: | ---: |
-| S&P 500 (^GSPC) | 7 430.93 | +0.71% | +3.26% | +3.45% | 🟢 haussière | 2 065 920 000 |
-| Nasdaq (^IXIC) | 25 187.15 | +0.63% | +3.14% | +6.79% | 🟢 haussière | 6 351 610 000 |
-| Dow Jones (^DJI) | 50 539.15 | +0.86% | +3.20% | +0.71% | 🟢 haussière | 233 650 000 |
+| S&P 500 (^GSPC) | 7 418.97 | -0.16% | +1.61% | +1.01% | 🟢 haussière | 1 866 570 000 |
+| Nasdaq (^IXIC) | 25 090.63 | -0.38% | +0.81% | +2.50% | 🟢 haussière | 7 108 772 000 |
+| Dow Jones (^DJI) | 50 481.92 | -0.11% | +1.83% | -0.67% | 🟢 haussière | 345 753 971 |
 
 ### Watchlist actions US
 | Actif | Dernier | 1j | 5j | 1 mois | Tendance | Volume |
 | --- | ---: | ---: | ---: | ---: | :---: | ---: |
-| Apple (AAPL) | 345.67 | +0.95% | +5.15% | -2.79% | 🟢 haussière | 12 929 900 |
-| Microsoft (MSFT) | 466.63 | +1.40% | +6.25% | -4.76% | 🟢 haussière | 7 264 200 |
-| Nvidia (NVDA) | 141.83 | +0.72% | +2.95% | -5.00% | 🟢 haussière | 116 821 500 |
-| Tesla (TSLA) | 393.52 | -0.13% | +4.65% | +3.52% | 🟢 haussière | 13 762 900 |
-| Amazon (AMZN) | 274.21 | +0.35% | +5.70% | +12.18% | 🟢 haussière | 13 949 800 |
-| Meta (META) | 736.89 | +0.91% | +4.70% | +20.82% | 🟢 haussière | 5 385 100 |
-| Alphabet (Google) (GOOGL) | 292.91 | +1.21% | +4.64% | +7.25% | 🟢 haussière | 13 247 100 |
+| Apple (AAPL) | 343.76 | -0.55% | +1.78% | -2.89% | 🟢 haussière | 22 134 137 |
+| Microsoft (MSFT) | 463.73 | -0.62% | +2.56% | -4.82% | 🟢 haussière | 10 979 039 |
+| Nvidia (NVDA) | 141.85 | +0.01% | +0.45% | -7.01% | 🟢 haussière | 139 280 600 |
+| Tesla (TSLA) | 385.83 | -1.95% | -1.91% | -6.74% | 🟢 haussière | 21 691 353 |
+| Amazon (AMZN) | 274.04 | -0.06% | +3.65% | +5.91% | 🟢 haussière | 19 815 361 |
+| Meta (META) | 729.11 | -1.06% | +2.34% | +15.10% | 🟢 haussière | 8 666 798 |
+| Alphabet (Google) (GOOGL) | 290.16 | -0.94% | +2.72% | -1.69% | 🟢 haussière | 16 528 871 |
 
 ## Marché France / Europe
 
 ### Indices
 | Actif | Dernier | 1j | 5j | 1 mois | Tendance | Volume |
 | --- | ---: | ---: | ---: | ---: | :---: | ---: |
-| CAC 40 (^FCHI) | 8 382.20 | +0.32% | +3.81% | +4.25% | 🟢 haussière | 12 792 800 |
-| Euro Stoxx 50 (^STOXX50E) | 6 257.19 | +0.25% | +3.40% | +3.01% | 🟢 haussière | 0 |
-| DAX (^GDAXI) | 26 305.62 | +1.41% | +5.97% | +3.82% | 🟢 haussière | 41 445 200 |
+| CAC 40 (^FCHI) | 8 401.16 | +0.23% | +3.03% | +3.08% | 🟢 haussière | 0 |
+| Euro Stoxx 50 (^STOXX50E) | 6 290.64 | +0.79% | +3.96% | +3.26% | ⚪ neutre | 0 |
+| DAX (^GDAXI) | 26 454.58 | +0.57% | +5.08% | +4.26% | ⚪ neutre | 0 |
 
 ### Watchlist actions France
 | Actif | Dernier | 1j | 5j | 1 mois | Tendance | Volume |
 | --- | ---: | ---: | ---: | ---: | :---: | ---: |
-| LVMH (MC.PA) | 373.20 | +0.24% | +2.82% | -5.45% | 🔴 baissière | 129 851 |
-| L'Oréal (OR.PA) | 456.00 | +0.50% | +1.97% | +3.42% | 🟢 haussière | 34 535 |
-| Airbus (AIR.PA) | 210.20 | -0.07% | +6.80% | +8.55% | 🟢 haussière | 159 343 |
-| TotalEnergies (TTE.PA) | 78.89 | -0.18% | +4.75% | +1.56% | 🟢 haussière | 543 944 |
-| BNP Paribas (BNP.PA) | 95.51 | +0.22% | +5.05% | +5.79% | 🟢 haussière | 393 383 |
-| Schneider Electric (SU.PA) | 235.85 | +0.00% | +2.70% | +4.31% | 🟢 haussière | 212 903 |
-| Hermès (RMS.PA) | 1 207.00 | +1.13% | +3.69% | -3.52% | 🔴 baissière | 17 595 |
+| LVMH (MC.PA) | 375.50 | +0.62% | +2.02% | -5.12% | 🔴 baissière | 264 404 |
+| L'Oréal (OR.PA) | 456.40 | +0.09% | +1.05% | +2.31% | 🔴 baissière | 98 279 |
+| Airbus (AIR.PA) | 209.40 | -0.38% | +4.97% | +8.19% | 🟢 haussière | 519 208 |
+| TotalEnergies (TTE.PA) | 79.66 | +0.98% | +4.04% | +0.66% | 🟢 haussière | 2 159 630 |
+| BNP Paribas (BNP.PA) | 96.46 | +0.99% | +4.52% | +5.61% | 🟢 haussière | 774 294 |
+| Schneider Electric (SU.PA) | 236.95 | +0.47% | +2.66% | +5.15% | 🟢 haussière | 330 058 |
+| Hermès (RMS.PA) | 1 208.50 | +0.12% | +3.11% | -4.77% | 🔴 baissière | 46 785 |
 
 ## Actions à surveiller
 
-- **Apple** (AAPL) — 345.67 | 5j +5.15% | tendance 🟢 haussière
-- **Microsoft** (MSFT) — 466.63 | 5j +6.25% | tendance 🟢 haussière
-- **Nvidia** (NVDA) — 141.83 | 5j +2.95% | tendance 🟢 haussière
-- **Tesla** (TSLA) — 393.52 | 5j +4.65% | tendance 🟢 haussière
-- **Amazon** (AMZN) — 274.21 | 5j +5.70% | tendance 🟢 haussière
-- **Meta** (META) — 736.89 | 5j +4.70% | tendance 🟢 haussière
-- **Alphabet (Google)** (GOOGL) — 292.91 | 5j +4.64% | tendance 🟢 haussière
-- **LVMH** (MC.PA) — 373.20 | 5j +2.82% | tendance 🔴 baissière
-- **L'Oréal** (OR.PA) — 456.00 | 5j +1.97% | tendance 🟢 haussière
-- **Airbus** (AIR.PA) — 210.20 | 5j +6.80% | tendance 🟢 haussière
-- **TotalEnergies** (TTE.PA) — 78.89 | 5j +4.75% | tendance 🟢 haussière
-- **BNP Paribas** (BNP.PA) — 95.51 | 5j +5.05% | tendance 🟢 haussière
-- **Schneider Electric** (SU.PA) — 235.85 | 5j +2.70% | tendance 🟢 haussière
-- **Hermès** (RMS.PA) — 1 207.00 | 5j +3.69% | tendance 🔴 baissière
+- **Apple** (AAPL) — 343.76 | 5j +1.78% | tendance 🟢 haussière
+- **Microsoft** (MSFT) — 463.73 | 5j +2.56% | tendance 🟢 haussière
+- **Nvidia** (NVDA) — 141.85 | 5j +0.45% | tendance 🟢 haussière
+- **Tesla** (TSLA) — 385.83 | 5j -1.91% | tendance 🟢 haussière
+- **Amazon** (AMZN) — 274.04 | 5j +3.65% | tendance 🟢 haussière
+- **Meta** (META) — 729.11 | 5j +2.34% | tendance 🟢 haussière
+- **Alphabet (Google)** (GOOGL) — 290.16 | 5j +2.72% | tendance 🟢 haussière
+- **LVMH** (MC.PA) — 375.50 | 5j +2.02% | tendance 🔴 baissière
+- **L'Oréal** (OR.PA) — 456.40 | 5j +1.05% | tendance 🔴 baissière
+- **Airbus** (AIR.PA) — 209.40 | 5j +4.97% | tendance 🟢 haussière
+- **TotalEnergies** (TTE.PA) — 79.66 | 5j +4.04% | tendance 🟢 haussière
+- **BNP Paribas** (BNP.PA) — 96.46 | 5j +4.52% | tendance 🟢 haussière
+- **Schneider Electric** (SU.PA) — 236.95 | 5j +2.66% | tendance 🟢 haussière
+- **Hermès** (RMS.PA) — 1 208.50 | 5j +3.11% | tendance 🔴 baissière
 
 ## Signaux positifs
 
-- **Airbus** (AIR.PA) : +6.80% sur 5 jours
-- **Microsoft** (MSFT) : +6.25% sur 5 jours
-- **DAX** (^GDAXI) : +5.97% sur 5 jours
-- **Amazon** (AMZN) : +5.70% sur 5 jours
-- **Apple** (AAPL) : +5.15% sur 5 jours
-- **BNP Paribas** (BNP.PA) : +5.05% sur 5 jours
-- **TotalEnergies** (TTE.PA) : +4.75% sur 5 jours
-- **Meta** (META) : +4.70% sur 5 jours
-- **Tesla** (TSLA) : +4.65% sur 5 jours
-- **Alphabet (Google)** (GOOGL) : +4.64% sur 5 jours
-- **CAC 40** (^FCHI) : +3.81% sur 5 jours
-- **Hermès** (RMS.PA) : +3.69% sur 5 jours
-- **Euro Stoxx 50** (^STOXX50E) : +3.40% sur 5 jours
-- **S&P 500** (^GSPC) : +3.26% sur 5 jours
-- **Dow Jones** (^DJI) : +3.20% sur 5 jours
-- **Nasdaq** (^IXIC) : +3.14% sur 5 jours
+- **DAX** (^GDAXI) : +5.08% sur 5 jours
+- **Airbus** (AIR.PA) : +4.97% sur 5 jours
+- **BNP Paribas** (BNP.PA) : +4.52% sur 5 jours
+- **TotalEnergies** (TTE.PA) : +4.04% sur 5 jours
+- **Euro Stoxx 50** (^STOXX50E) : +3.96% sur 5 jours
+- **Amazon** (AMZN) : +3.65% sur 5 jours
+- **Hermès** (RMS.PA) : +3.11% sur 5 jours
+- **CAC 40** (^FCHI) : +3.03% sur 5 jours
 
 ## Signaux négatifs
 
@@ -142,24 +115,23 @@ _Aucun signal marqué sur 5 jours._
 
 ## Risques à suivre
 
-- **Nvidia** (NVDA) : volatilité élevée (volatilité 4.30%)
-- **Tesla** (TSLA) : volatilité élevée (volatilité 3.41%)
-- **Alphabet (Google)** (GOOGL) : volatilité élevée (volatilité 2.51%)
+- **Nvidia** (NVDA) : volatilité élevée (volatilité 4.39%)
+- **Tesla** (TSLA) : volatilité élevée (volatilité 3.21%)
 
 ## News principales
 
-- [‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?](https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories) — *MarketWatch*
-- [‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories) — *MarketWatch*
-- [‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?](https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories) — *MarketWatch*
-- [Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.](https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories) — *MarketWatch*
-- [‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement](https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories) — *MarketWatch*
+- [Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.](https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories) — *MarketWatch*
+- [Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears](https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories) — *MarketWatch*
+- [The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.](https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories) — *MarketWatch*
+- [Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?](https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories) — *MarketWatch*
+- [My brother took in our father — now he’s evicting my sisters from our family home. What can I do?](https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories) — *MarketWatch*
+- [Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027](https://www.cnbc.com/2026/12/28/josh-brown-marriott-airbnb-travel-stocks-2027.html) — *CNBC Markets*
+- [Disney and General Motors rank among potential buyback winners heading into 2027, says Wolfe Research](https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html) — *CNBC Markets*
+- [This unique fintech software stock lagged the market in 2026. Now it could bounce back, Bank of America says](https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html) — *CNBC Markets*
 - [Goldman Sachs says these stocks are too attractive to ignore in 2027](https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html) — *CNBC Markets*
 - [Buffett's children remain in control at Berkshire... for now](https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html) — *CNBC Markets*
-- [From squishies to PAW Patrol, three ways investors can play the toy boom in 2027](https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html) — *CNBC Markets*
-- [This unloved retail stock is one of the great capital return stories. Investors are sticking with it](https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html) — *CNBC Markets*
-- [Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’](https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html) — *CNBC Markets*
-- [Singapore charges Megaspeed over alleged handling of criminal proceeds](https://www.investing.com/news/stock-market-news/singapore-charges-megaspeed-over-alleged-handling-of-criminal-proceeds-5104239) — *Investing.com*
-- [China submits draft AI bill to top legislature for first review, Xinhua reports](https://www.investing.com/news/stock-market-news/china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports-5104235) — *Investing.com*
+- [Russia stocks lower at close of trade; MOEX Russia Index down 1.86%](https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-186-5105132) — *Investing.com*
+- [Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show](https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903) — *Investing.com*
 
 ## Disclaimer
 
